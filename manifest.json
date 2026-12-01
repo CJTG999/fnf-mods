@@ -1,0 +1,403 @@
+{
+  "name": "FNF Mods Library",
+  "version": 1,
+  "repository": "https://github.com/CJTG999/fnf-mods",
+  "games": [
+    {
+      "name": "2hot",
+      "path": "2hot/index.html"
+    },
+    {
+      "name": "Accelerant Hank",
+      "path": "accelerant-hank/index.html"
+    },
+    {
+      "name": "Agoti",
+      "path": "agoti/index.html"
+    },
+    {
+      "name": "Alternated",
+      "path": "alternated/index.html"
+    },
+    {
+      "name": "Animation",
+      "path": "animation/index.html"
+    },
+    {
+      "name": "Annie",
+      "path": "annie/index.html"
+    },
+    {
+      "name": "Asdf Muffin",
+      "path": "asdf-muffin/index.html"
+    },
+    {
+      "name": "Below Depths",
+      "path": "below-depths/index.html"
+    },
+    {
+      "name": "Binary Breakdown",
+      "path": "binary-breakdown/index.html"
+    },
+    {
+      "name": "Blacks Betrayal",
+      "path": "blacks-betrayal/index.html"
+    },
+    {
+      "name": "Bob V2",
+      "path": "bob-v2/index.html"
+    },
+    {
+      "name": "Bside",
+      "path": "bside/index.html"
+    },
+    {
+      "name": "Camellia Rude Buster",
+      "path": "camellia-rude-buster/index.html"
+    },
+    {
+      "name": "Candy Carrier",
+      "path": "candy-carrier/index.html"
+    },
+    {
+      "name": "Carol V2",
+      "path": "carol-v2/index.html"
+    },
+    {
+      "name": "Cg5",
+      "path": "cg5/index.html"
+    },
+    {
+      "name": "Chara",
+      "path": "chara/index.html"
+    },
+    {
+      "name": "City Tales",
+      "path": "city-tales/index.html"
+    },
+    {
+      "name": "Confronting Yourself",
+      "path": "confronting-yourself/index.html"
+    },
+    {
+      "name": "Corrosion",
+      "path": "corrosion/index.html"
+    },
+    {
+      "name": "Cory",
+      "path": "cory/index.html"
+    },
+    {
+      "name": "Crunchin",
+      "path": "crunchin/index.html"
+    },
+    {
+      "name": "D Sides",
+      "path": "d-sides/index.html"
+    },
+    {
+      "name": "Dave And Bambi V3",
+      "path": "dave-and-bambi-v3/index.html"
+    },
+    {
+      "name": "Deciever",
+      "path": "deciever/index.html"
+    },
+    {
+      "name": "Desolation",
+      "path": "desolation/index.html"
+    },
+    {
+      "name": "Doki Takeover Plus",
+      "path": "doki-takeover-plus/index.html"
+    },
+    {
+      "name": "Drop And Roll",
+      "path": "drop-and-roll/index.html"
+    },
+    {
+      "name": "Due Debts",
+      "path": "due-debts/index.html"
+    },
+    {
+      "name": "Dustin",
+      "path": "dustin/index.html"
+    },
+    {
+      "name": "Dusttale",
+      "path": "dusttale/index.html"
+    },
+    {
+      "name": "Fleetway",
+      "path": "fleetway/index.html"
+    },
+    {
+      "name": "Fnaf 3",
+      "path": "fnaf-3/index.html"
+    },
+    {
+      "name": "Fnaf1",
+      "path": "fnaf1/index.html"
+    },
+    {
+      "name": "Fnaf2",
+      "path": "fnaf2/index.html"
+    },
+    {
+      "name": "Fnatpt",
+      "path": "fnatpt/index.html"
+    },
+    {
+      "name": "Gamebreaker Bundle",
+      "path": "gamebreaker-bundle/index.html"
+    },
+    {
+      "name": "Glorkgloo",
+      "path": "glorkgloo/index.html"
+    },
+    {
+      "name": "Golden Apple",
+      "path": "golden-apple/index.html"
+    },
+    {
+      "name": "Herobrine",
+      "path": "herobrine/index.html"
+    },
+    {
+      "name": "Hex",
+      "path": "hex/index.html"
+    },
+    {
+      "name": "Holiday",
+      "path": "holiday/index.html"
+    },
+    {
+      "name": "Hypno V2",
+      "path": "hypno-v2/index.html"
+    },
+    {
+      "name": "Imposter Bside",
+      "path": "imposter-bside/index.html"
+    },
+    {
+      "name": "Imposter V4 Copy",
+      "path": "imposter-v4 copy/index.html"
+    },
+    {
+      "name": "Infernal Bout",
+      "path": "infernal-bout/index.html"
+    },
+    {
+      "name": "Iron Lung",
+      "path": "iron-lung/index.html"
+    },
+    {
+      "name": "Japan Creepypasta",
+      "path": "japan-creepypasta/index.html"
+    },
+    {
+      "name": "Lost Animatic",
+      "path": "lost-animatic/index.html"
+    },
+    {
+      "name": "Madness 0201A",
+      "path": "madness-0201A/index.html"
+    },
+    {
+      "name": "Maginage Matches",
+      "path": "maginage-matches/index.html"
+    },
+    {
+      "name": "Mario Port",
+      "path": "mario-port/index.html"
+    },
+    {
+      "name": "Matt V2",
+      "path": "matt-v2/index.html"
+    },
+    {
+      "name": "Matt V3",
+      "path": "matt-v3/index.html"
+    },
+    {
+      "name": "Mcmadness",
+      "path": "mcmadness/index.html"
+    },
+    {
+      "name": "Miku",
+      "path": "miku/index.html"
+    },
+    {
+      "name": "Mistful Crimson",
+      "path": "mistful-crimson/index.html"
+    },
+    {
+      "name": "Mm Dside",
+      "path": "mm-dside/index.html"
+    },
+    {
+      "name": "Mobmod",
+      "path": "mobmod/index.html"
+    },
+    {
+      "name": "Neo",
+      "path": "neo/index.html"
+    },
+    {
+      "name": "New Week6",
+      "path": "new-week6/index.html"
+    },
+    {
+      "name": "Ourple Guy V2",
+      "path": "ourple-guy-v2/index.html"
+    },
+    {
+      "name": "Outnumbered",
+      "path": "outnumbered/index.html"
+    },
+    {
+      "name": "Piggyfield",
+      "path": "piggyfield/index.html"
+    },
+    {
+      "name": "Pluto",
+      "path": "pluto/index.html"
+    },
+    {
+      "name": "Pokepasta Perdition",
+      "path": "pokepasta-perdition/index.html"
+    },
+    {
+      "name": "Powerjack",
+      "path": "powerjack/index.html"
+    },
+    {
+      "name": "Remnants",
+      "path": "remnants/index.html"
+    },
+    {
+      "name": "Rev Mixed",
+      "path": "rev-mixed/index.html"
+    },
+    {
+      "name": "Rewrite",
+      "path": "rewrite/index.html"
+    },
+    {
+      "name": "Rewritev22",
+      "path": "rewritev22/index.html"
+    },
+    {
+      "name": "Ryhthmic Revolution",
+      "path": "ryhthmic-revolution/index.html"
+    },
+    {
+      "name": "Sarventes",
+      "path": "sarventes/index.html"
+    },
+    {
+      "name": "Self Paced",
+      "path": "self-paced/index.html"
+    },
+    {
+      "name": "Shaggy 4key",
+      "path": "shaggy-4key/index.html"
+    },
+    {
+      "name": "Shaggyxmatt",
+      "path": "shaggyxmatt/index.html"
+    },
+    {
+      "name": "Shucks Demo",
+      "path": "shucks-demo/index.html"
+    },
+    {
+      "name": "Shucks V2",
+      "path": "shucks-v2/index.html"
+    },
+    {
+      "name": "Sky",
+      "path": "sky/index.html"
+    },
+    {
+      "name": "Smb Game Over",
+      "path": "smb-game-over/index.html"
+    },
+    {
+      "name": "Sohv2",
+      "path": "sohv2/index.html"
+    },
+    {
+      "name": "Sonic Exe 4",
+      "path": "sonic-exe-4/index.html"
+    },
+    {
+      "name": "Spong",
+      "path": "spong/index.html"
+    },
+    {
+      "name": "Starlight Mayhem",
+      "path": "starlight-mayhem/index.html"
+    },
+    {
+      "name": "Sunday Hd",
+      "path": "sunday-hd/index.html"
+    },
+    {
+      "name": "Sunday Rookie",
+      "path": "sunday-rookie/index.html"
+    },
+    {
+      "name": "Tabi",
+      "path": "tabi/index.html"
+    },
+    {
+      "name": "Tails Gets Trolledv2",
+      "path": "tails-gets-trolledv2/index.html"
+    },
+    {
+      "name": "Too Slow Fran",
+      "path": "too-slow-fran/index.html"
+    },
+    {
+      "name": "Tricky",
+      "path": "tricky/index.html"
+    },
+    {
+      "name": "Ugh",
+      "path": "ugh/index.html"
+    },
+    {
+      "name": "Undertale",
+      "path": "undertale/index.html"
+    },
+    {
+      "name": "Void",
+      "path": "void/index.html"
+    },
+    {
+      "name": "Walten Files",
+      "path": "walten-files/index.html"
+    },
+    {
+      "name": "Wbwwb",
+      "path": "wbwwb/index.html"
+    },
+    {
+      "name": "Wednesday Infedility",
+      "path": "wednesday-infedility/index.html"
+    },
+    {
+      "name": "Whitty",
+      "path": "whitty/index.html"
+    },
+    {
+      "name": "X Event",
+      "path": "x-event/index.html"
+    },
+    {
+      "name": "Zardy",
+      "path": "zardy/index.html"
+    }
+  ]
+}
