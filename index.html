@@ -1,71 +1,66 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-	
-	<meta charset="utf-8">
-	
-	<title>Friday Night Funkin</title>
-	
-	<meta id="viewport" name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-	<meta name="apple-mobile-web-app-capable" content="yes">
-	
-	
-	<link rel="shortcut icon" type="image/png" href="/favicon.png">
-	
-	
-	<script type="text/javascript" src="Funkin.js"></script>
-	
-	<script>
-		window.addEventListener ("touchmove", function (event) { event.preventDefault (); }, { capture: false, passive: false });
-		if (typeof window.devicePixelRatio !='undefined' && window.devicePixelRatio > 2) {
-			var meta = document.getElementById ("viewport");
-			meta.setAttribute ('content', 'width=device-width, initial-scale=' + (2 / window.devicePixelRatio) + ', user-scalable=no');
-		}
-	</script>
-	
-	<style>
-		html,body { margin: 0; padding: 0; height: 100%; overflow: hidden; }
-		#openfl-content { background: #000000; width: 100%; height: 100%; }
-		@font-face {
-			font-family: 'VCR OSD Mono';
-			src: url('assets/fonts/vcr.eot?#iefix') format('embedded-opentype'),
-			url('assets/fonts/vcr.woff') format('woff'),
-			url('assets/fonts/vcr.ttf') format('truetype'),
-			url('assets/fonts/vcr.svg#VCR%20OSD%20Mono') format('svg');
-			font-weight: normal;
-			font-style: normal;
-		}
-		@font-face {
-			font-family: 'Nokia Cellphone FC Small';
-			src: url('flixel/fonts/nokiafc22.eot?#iefix') format('embedded-opentype'),
-			url('flixel/fonts/nokiafc22.woff') format('woff'),
-			url('flixel/fonts/nokiafc22.ttf') format('truetype'),
-			url('flixel/fonts/nokiafc22.svg#Nokia%20Cellphone%20FC%20Small') format('svg');
-			font-weight: normal;
-			font-style: normal;
-		}
-		@font-face {
-			font-family: 'Monsterrat';
-			src: url('flixel/fonts/monsterrat.eot?#iefix') format('embedded-opentype'),
-			url('flixel/fonts/monsterrat.woff') format('woff'),
-			url('flixel/fonts/monsterrat.ttf') format('truetype'),
-			url('flixel/fonts/monsterrat.svg#Monsterrat') format('svg');
-			font-weight: normal;
-			font-style: normal;
-		}
-
-	</style>
-	
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101014">
+<title>FNF Mods Library</title>
+<style>
+:root{color-scheme:dark;--bg:#101014;--panel:#19191f;--panel2:#22222b;--line:#30303b;--text:#f5f5f7;--muted:#a4a4b2;--accent:#ff4e8a}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% -20%,#382035 0,transparent 55%),var(--bg);color:var(--text);font:15px/1.5 system-ui,-apple-system,Segoe UI,sans-serif;min-height:100vh}
+header{padding:28px clamp(18px,4vw,56px) 20px;border-bottom:1px solid var(--line);background:#101014cc;position:sticky;top:0;z-index:5;backdrop-filter:blur(16px)}
+.top{max-width:1500px;margin:auto;display:flex;align-items:center;gap:18px;flex-wrap:wrap}.brand{margin-right:auto}.brand h1{margin:0;font-size:clamp(23px,3vw,34px);letter-spacing:-1.2px}.brand p{margin:3px 0 0;color:var(--muted)}
+.search{width:min(380px,100%);padding:12px 15px;border:1px solid var(--line);border-radius:12px;background:var(--panel);color:var(--text);font:inherit;outline:none}.search:focus{border-color:var(--accent)}
+main{max-width:1500px;margin:auto;padding:25px clamp(18px,4vw,56px) 60px}.toolbar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:20px;color:var(--muted);flex-wrap:wrap}
+button{font:inherit;cursor:pointer;border:1px solid var(--line);border-radius:10px;padding:9px 13px;background:var(--panel2);color:var(--text)}button:hover{border-color:var(--accent)}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(205px,1fr));gap:13px}
+.game{min-height:112px;padding:16px;text-align:left;display:flex;flex-direction:column;justify-content:space-between;background:linear-gradient(145deg,#22222b,#17171d);transition:transform .15s,border-color .15s}.game:hover{transform:translateY(-2px);border-color:var(--accent)}.game strong{font-size:16px}.game small{color:var(--muted);overflow-wrap:anywhere}
+.empty{padding:40px;text-align:center;color:var(--muted);grid-column:1/-1}.status{color:var(--muted);font-size:13px}
+#player{position:fixed;inset:0;background:#08080b;z-index:20;display:none;flex-direction:column}#player.active{display:flex}.playerbar{height:58px;display:flex;align-items:center;gap:12px;padding:8px 14px;background:#17171e;border-bottom:1px solid var(--line)}#playingTitle{font-weight:650;margin-right:auto;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}#gameFrame{width:100%;height:calc(100% - 58px);border:0;background:#000}
+.note{max-width:1500px;margin:0 auto;padding:0 clamp(18px,4vw,56px) 24px;color:var(--muted);font-size:13px}
+@media(max-width:600px){header{position:static}.search{width:100%}.game{min-height:92px}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
 </head>
 <body>
-	
-	<noscript>This webpage makes extensive use of JavaScript. Please enable JavaScript in your web browser to view this page.</noscript>
-	
-	<div id="openfl-content"></div>
-	
-	<script type="text/javascript">
-		lime.embed ("Funkin", "openfl-content", 1280, 720, { parameters: {} });
-	</script>
-	
+<header><div class="top"><div class="brand"><h1>Friday Night Funkin' Mods</h1><p>Choose a game from the collection.</p></div><input id="search" class="search" type="search" placeholder="Search mods…" autocomplete="off" aria-label="Search mods"></div></header>
+<main><div class="toolbar"><span id="count">Loading library…</span><button id="vslice" type="button">Play original FNF</button></div><section id="grid" class="grid" aria-live="polite"></section></main>
+<div class="note">Games run from this repository. Some games may take a little while to load. Use the close button to return to the library.</div>
+<section id="player" aria-label="Game player"><div class="playerbar"><button id="close" type="button">← Library</button><span id="playingTitle">Loading…</span><button id="newTab" type="button">Open in new tab ↗</button><button id="fullscreen" type="button">Fullscreen</button></div><iframe id="gameFrame" title="Friday Night Funkin' game" allow="autoplay; fullscreen; gamepad; pointer-lock" allowfullscreen></iframe></section>
+<script>
+const MANIFEST_URL = "./manifest.json";
+const grid = document.getElementById("grid"), search = document.getElementById("search");
+const count = document.getElementById("count"), player = document.getElementById("player");
+const frame = document.getElementById("gameFrame"), title = document.getElementById("playingTitle");
+let games = [], selectedPath = "";
+function safePath(path){return path.split("/").map(encodeURIComponent).join("/");}
+function render(){
+ const q=search.value.trim().toLowerCase();
+ const shown=games.filter(g=>g.name.toLowerCase().includes(q)||g.path.toLowerCase().includes(q));
+ count.textContent=shown.length+" of "+games.length+" games";
+ grid.replaceChildren();
+ if(!shown.length){const p=document.createElement("div");p.className="empty";p.textContent="No mods found. Try another search.";grid.append(p);return;}
+ for(const game of shown){
+  const b=document.createElement("button");b.className="game";b.type="button";
+  const strong=document.createElement("strong");strong.textContent=game.name;
+  const small=document.createElement("small");small.textContent=game.path;
+  b.append(strong,small);b.addEventListener("click",()=>launch(game));grid.append(b);
+ }
+}
+function launch(game){
+ selectedPath=game.path;title.textContent=game.name;
+ frame.src=safePath(game.path);player.classList.add("active");
+ document.body.style.overflow="hidden";
+}
+function closePlayer(){player.classList.remove("active");frame.src="about:blank";document.body.style.overflow="";}
+document.getElementById("close").addEventListener("click",closePlayer);
+document.getElementById("newTab").addEventListener("click",()=>{if(selectedPath)window.open(safePath(selectedPath),"_blank","noopener");});
+document.getElementById("fullscreen").addEventListener("click",()=>{if(frame.requestFullscreen)frame.requestFullscreen();});
+document.getElementById("vslice").addEventListener("click",()=>launch({name:"Original Friday Night Funkin'",path:"vslice.html"}));
+search.addEventListener("input",render);
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&player.classList.contains("active"))closePlayer();});
+fetch(MANIFEST_URL).then(r=>{if(!r.ok)throw new Error("Could not load manifest.json");return r.json();}).then(data=>{
+ games=Array.isArray(data.games)?data.games:[];
+ games.sort((a,b)=>a.name.localeCompare(b.name));render();
+}).catch(err=>{count.textContent="Library failed to load";grid.innerHTML='<div class="empty">Could not load manifest.json. Check that the file exists beside index.html.</div>';console.error(err);});
+</script>
 </body>
 </html>
