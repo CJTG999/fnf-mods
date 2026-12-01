@@ -1,0 +1,502 @@
+{
+  "name": "FNF Mods",
+  "repository": "https://github.com/CJTG999/fnf-mods",
+  "generatedFrom": "Repository files containing an index.html entry point",
+  "mods": [
+    {
+      "id": "2hot",
+      "name": "2Hot",
+      "path": "2hot/index.html"
+    },
+    {
+      "id": "accelerant-hank",
+      "name": "Accelerant-Hank",
+      "path": "accelerant-hank/index.html"
+    },
+    {
+      "id": "agoti",
+      "name": "Agoti",
+      "path": "agoti/index.html"
+    },
+    {
+      "id": "alternated",
+      "name": "Alternated",
+      "path": "alternated/index.html"
+    },
+    {
+      "id": "animation",
+      "name": "Animation",
+      "path": "animation/index.html"
+    },
+    {
+      "id": "annie",
+      "name": "Annie",
+      "path": "annie/index.html"
+    },
+    {
+      "id": "asdf-muffin",
+      "name": "Asdf-Muffin",
+      "path": "asdf-muffin/index.html"
+    },
+    {
+      "id": "below-depths",
+      "name": "Below-Depths",
+      "path": "below-depths/index.html"
+    },
+    {
+      "id": "binary-breakdown",
+      "name": "Binary-Breakdown",
+      "path": "binary-breakdown/index.html"
+    },
+    {
+      "id": "blacks-betrayal",
+      "name": "Blacks-Betrayal",
+      "path": "blacks-betrayal/index.html"
+    },
+    {
+      "id": "bob-v2",
+      "name": "Bob-V2",
+      "path": "bob-v2/index.html"
+    },
+    {
+      "id": "bside",
+      "name": "B-Side",
+      "path": "bside/index.html"
+    },
+    {
+      "id": "camellia-rude-buster",
+      "name": "Camellia-Rude-Buster",
+      "path": "camellia-rude-buster/index.html"
+    },
+    {
+      "id": "candy-carrier",
+      "name": "Candy-Carrier",
+      "path": "candy-carrier/index.html"
+    },
+    {
+      "id": "carol-v2",
+      "name": "Carol-V2",
+      "path": "carol-v2/index.html"
+    },
+    {
+      "id": "cg5",
+      "name": "CG5",
+      "path": "cg5/index.html"
+    },
+    {
+      "id": "chara",
+      "name": "Chara",
+      "path": "chara/index.html"
+    },
+    {
+      "id": "city-tales",
+      "name": "City-Tales",
+      "path": "city-tales/index.html"
+    },
+    {
+      "id": "confronting-yourself",
+      "name": "Confronting-Yourself",
+      "path": "confronting-yourself/index.html"
+    },
+    {
+      "id": "corrosion",
+      "name": "Corrosion",
+      "path": "corrosion/index.html"
+    },
+    {
+      "id": "cory",
+      "name": "Cory",
+      "path": "cory/index.html"
+    },
+    {
+      "id": "crunchin",
+      "name": "Crunchin",
+      "path": "crunchin/index.html"
+    },
+    {
+      "id": "d-sides",
+      "name": "D-Sides",
+      "path": "d-sides/index.html"
+    },
+    {
+      "id": "dave-and-bambi-v3",
+      "name": "Dave-And-Bambi-V3",
+      "path": "dave-and-bambi-v3/index.html"
+    },
+    {
+      "id": "deciever",
+      "name": "Deciever",
+      "path": "deciever/index.html"
+    },
+    {
+      "id": "desolation",
+      "name": "Desolation",
+      "path": "desolation/index.html"
+    },
+    {
+      "id": "doki-takeover-plus",
+      "name": "Doki-Takeover-Plus",
+      "path": "doki-takeover-plus/index.html"
+    },
+    {
+      "id": "drop-and-roll",
+      "name": "Drop-And-Roll",
+      "path": "drop-and-roll/index.html"
+    },
+    {
+      "id": "due-debts",
+      "name": "Due-Debts",
+      "path": "due-debts/index.html"
+    },
+    {
+      "id": "dustin",
+      "name": "Dustin",
+      "path": "dustin/index.html"
+    },
+    {
+      "id": "dusttale",
+      "name": "Dusttale",
+      "path": "dusttale/index.html"
+    },
+    {
+      "id": "fleetway",
+      "name": "Fleetway",
+      "path": "fleetway/index.html"
+    },
+    {
+      "id": "fnaf-3",
+      "name": "FNAF-3",
+      "path": "fnaf-3/index.html"
+    },
+    {
+      "id": "fnaf1",
+      "name": "FNAF1",
+      "path": "fnaf1/index.html"
+    },
+    {
+      "id": "fnaf2",
+      "name": "FNAF2",
+      "path": "fnaf2/index.html"
+    },
+    {
+      "id": "fnatpt",
+      "name": "Fnatpt",
+      "path": "fnatpt/index.html"
+    },
+    {
+      "id": "gamebreaker-bundle",
+      "name": "Gamebreaker-Bundle",
+      "path": "gamebreaker-bundle/index.html"
+    },
+    {
+      "id": "glorkgloo",
+      "name": "Glorkgloo",
+      "path": "glorkgloo/index.html"
+    },
+    {
+      "id": "golden-apple",
+      "name": "Golden-Apple",
+      "path": "golden-apple/index.html"
+    },
+    {
+      "id": "herobrine",
+      "name": "Herobrine",
+      "path": "herobrine/index.html"
+    },
+    {
+      "id": "hex",
+      "name": "Hex",
+      "path": "hex/index.html"
+    },
+    {
+      "id": "holiday",
+      "name": "Holiday",
+      "path": "holiday/index.html"
+    },
+    {
+      "id": "hypno-v2",
+      "name": "Hypno-V2",
+      "path": "hypno-v2/index.html"
+    },
+    {
+      "id": "imposter-bside",
+      "name": "Imposter-Bside",
+      "path": "imposter-bside/index.html"
+    },
+    {
+      "id": "imposter-v4 copy",
+      "name": "Imposter-V4 (Copy)",
+      "path": "imposter-v4 copy/index.html"
+    },
+    {
+      "id": "infernal-bout",
+      "name": "Infernal-Bout",
+      "path": "infernal-bout/index.html"
+    },
+    {
+      "id": "iron-lung",
+      "name": "Iron-Lung",
+      "path": "iron-lung/index.html"
+    },
+    {
+      "id": "japan-creepypasta",
+      "name": "Japan-Creepypasta",
+      "path": "japan-creepypasta/index.html"
+    },
+    {
+      "id": "lost-animatic",
+      "name": "Lost-Animatic",
+      "path": "lost-animatic/index.html"
+    },
+    {
+      "id": "madness-0201A",
+      "name": "Madness-0201A",
+      "path": "madness-0201A/index.html"
+    },
+    {
+      "id": "maginage-matches",
+      "name": "Maginage-Matches",
+      "path": "maginage-matches/index.html"
+    },
+    {
+      "id": "mario-port",
+      "name": "Mario-Port",
+      "path": "mario-port/index.html"
+    },
+    {
+      "id": "matt-v2",
+      "name": "Matt-V2",
+      "path": "matt-v2/index.html"
+    },
+    {
+      "id": "matt-v3",
+      "name": "Matt-V3",
+      "path": "matt-v3/index.html"
+    },
+    {
+      "id": "mcmadness",
+      "name": "MCMadness",
+      "path": "mcmadness/index.html"
+    },
+    {
+      "id": "miku",
+      "name": "Miku",
+      "path": "miku/index.html"
+    },
+    {
+      "id": "mistful-crimson",
+      "name": "Mistful-Crimson",
+      "path": "mistful-crimson/index.html"
+    },
+    {
+      "id": "mm-dside",
+      "name": "MM D-Side",
+      "path": "mm-dside/index.html"
+    },
+    {
+      "id": "mobmod",
+      "name": "Mobmod",
+      "path": "mobmod/index.html"
+    },
+    {
+      "id": "neo",
+      "name": "Neo",
+      "path": "neo/index.html"
+    },
+    {
+      "id": "new-week6",
+      "name": "New-Week6",
+      "path": "new-week6/index.html"
+    },
+    {
+      "id": "ourple-guy-v2",
+      "name": "Ourple-Guy-V2",
+      "path": "ourple-guy-v2/index.html"
+    },
+    {
+      "id": "outnumbered",
+      "name": "Outnumbered",
+      "path": "outnumbered/index.html"
+    },
+    {
+      "id": "piggyfield",
+      "name": "Piggyfield",
+      "path": "piggyfield/index.html"
+    },
+    {
+      "id": "pluto",
+      "name": "Pluto",
+      "path": "pluto/index.html"
+    },
+    {
+      "id": "pokepasta-perdition",
+      "name": "Pokepasta-Perdition",
+      "path": "pokepasta-perdition/index.html"
+    },
+    {
+      "id": "powerjack",
+      "name": "Powerjack",
+      "path": "powerjack/index.html"
+    },
+    {
+      "id": "remnants",
+      "name": "Remnants",
+      "path": "remnants/index.html"
+    },
+    {
+      "id": "rev-mixed",
+      "name": "Rev-Mixed",
+      "path": "rev-mixed/index.html"
+    },
+    {
+      "id": "rewrite",
+      "name": "Rewrite",
+      "path": "rewrite/index.html"
+    },
+    {
+      "id": "rewritev22",
+      "name": "Rewritev22",
+      "path": "rewritev22/index.html"
+    },
+    {
+      "id": "ryhthmic-revolution",
+      "name": "Ryhthmic-Revolution",
+      "path": "ryhthmic-revolution/index.html"
+    },
+    {
+      "id": "sarventes",
+      "name": "Sarventes",
+      "path": "sarventes/index.html"
+    },
+    {
+      "id": "self-paced",
+      "name": "Self-Paced",
+      "path": "self-paced/index.html"
+    },
+    {
+      "id": "shaggy-4key",
+      "name": "Shaggy-4key",
+      "path": "shaggy-4key/index.html"
+    },
+    {
+      "id": "shaggyxmatt",
+      "name": "Shaggyxmatt",
+      "path": "shaggyxmatt/index.html"
+    },
+    {
+      "id": "shucks-demo",
+      "name": "Shucks-Demo",
+      "path": "shucks-demo/index.html"
+    },
+    {
+      "id": "shucks-v2",
+      "name": "Shucks-V2",
+      "path": "shucks-v2/index.html"
+    },
+    {
+      "id": "sky",
+      "name": "Sky",
+      "path": "sky/index.html"
+    },
+    {
+      "id": "smb-game-over",
+      "name": "Smb-Game-Over",
+      "path": "smb-game-over/index.html"
+    },
+    {
+      "id": "sohv2",
+      "name": "SOH V2",
+      "path": "sohv2/index.html"
+    },
+    {
+      "id": "sonic-exe-4",
+      "name": "Sonic-Exe-4",
+      "path": "sonic-exe-4/index.html"
+    },
+    {
+      "id": "spong",
+      "name": "Spong",
+      "path": "spong/index.html"
+    },
+    {
+      "id": "starlight-mayhem",
+      "name": "Starlight-Mayhem",
+      "path": "starlight-mayhem/index.html"
+    },
+    {
+      "id": "sunday-hd",
+      "name": "Sunday-Hd",
+      "path": "sunday-hd/index.html"
+    },
+    {
+      "id": "sunday-rookie",
+      "name": "Sunday-Rookie",
+      "path": "sunday-rookie/index.html"
+    },
+    {
+      "id": "tabi",
+      "name": "Tabi",
+      "path": "tabi/index.html"
+    },
+    {
+      "id": "tails-gets-trolledv2",
+      "name": "Tails-Gets-Trolledv2",
+      "path": "tails-gets-trolledv2/index.html"
+    },
+    {
+      "id": "too-slow-fran",
+      "name": "Too-Slow-Fran",
+      "path": "too-slow-fran/index.html"
+    },
+    {
+      "id": "tricky",
+      "name": "Tricky",
+      "path": "tricky/index.html"
+    },
+    {
+      "id": "ugh",
+      "name": "UGH",
+      "path": "ugh/index.html"
+    },
+    {
+      "id": "undertale",
+      "name": "Undertale",
+      "path": "undertale/index.html"
+    },
+    {
+      "id": "void",
+      "name": "Void",
+      "path": "void/index.html"
+    },
+    {
+      "id": "walten-files",
+      "name": "Walten-Files",
+      "path": "walten-files/index.html"
+    },
+    {
+      "id": "wbwwb",
+      "name": "WBWWB",
+      "path": "wbwwb/index.html"
+    },
+    {
+      "id": "wednesday-infedility",
+      "name": "Wednesday-Infedility",
+      "path": "wednesday-infedility/index.html"
+    },
+    {
+      "id": "whitty",
+      "name": "Whitty",
+      "path": "whitty/index.html"
+    },
+    {
+      "id": "x-event",
+      "name": "X-Event",
+      "path": "x-event/index.html"
+    },
+    {
+      "id": "zardy",
+      "name": "Zardy",
+      "path": "zardy/index.html"
+    }
+  ]
+}
