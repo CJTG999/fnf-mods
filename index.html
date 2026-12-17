@@ -1,66 +1,140 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#101014">
-<title>FNF Mods Library</title>
-<style>
-:root{color-scheme:dark;--bg:#101014;--panel:#19191f;--panel2:#22222b;--line:#30303b;--text:#f5f5f7;--muted:#a4a4b2;--accent:#ff4e8a}
-*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% -20%,#382035 0,transparent 55%),var(--bg);color:var(--text);font:15px/1.5 system-ui,-apple-system,Segoe UI,sans-serif;min-height:100vh}
-header{padding:28px clamp(18px,4vw,56px) 20px;border-bottom:1px solid var(--line);background:#101014cc;position:sticky;top:0;z-index:5;backdrop-filter:blur(16px)}
-.top{max-width:1500px;margin:auto;display:flex;align-items:center;gap:18px;flex-wrap:wrap}.brand{margin-right:auto}.brand h1{margin:0;font-size:clamp(23px,3vw,34px);letter-spacing:-1.2px}.brand p{margin:3px 0 0;color:var(--muted)}
-.search{width:min(380px,100%);padding:12px 15px;border:1px solid var(--line);border-radius:12px;background:var(--panel);color:var(--text);font:inherit;outline:none}.search:focus{border-color:var(--accent)}
-main{max-width:1500px;margin:auto;padding:25px clamp(18px,4vw,56px) 60px}.toolbar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:20px;color:var(--muted);flex-wrap:wrap}
-button{font:inherit;cursor:pointer;border:1px solid var(--line);border-radius:10px;padding:9px 13px;background:var(--panel2);color:var(--text)}button:hover{border-color:var(--accent)}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(205px,1fr));gap:13px}
-.game{min-height:112px;padding:16px;text-align:left;display:flex;flex-direction:column;justify-content:space-between;background:linear-gradient(145deg,#22222b,#17171d);transition:transform .15s,border-color .15s}.game:hover{transform:translateY(-2px);border-color:var(--accent)}.game strong{font-size:16px}.game small{color:var(--muted);overflow-wrap:anywhere}
-.empty{padding:40px;text-align:center;color:var(--muted);grid-column:1/-1}.status{color:var(--muted);font-size:13px}
-#player{position:fixed;inset:0;background:#08080b;z-index:20;display:none;flex-direction:column}#player.active{display:flex}.playerbar{height:58px;display:flex;align-items:center;gap:12px;padding:8px 14px;background:#17171e;border-bottom:1px solid var(--line)}#playingTitle{font-weight:650;margin-right:auto;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}#gameFrame{width:100%;height:calc(100% - 58px);border:0;background:#000}
-.note{max-width:1500px;margin:0 auto;padding:0 clamp(18px,4vw,56px) 24px;color:var(--muted);font-size:13px}
-@media(max-width:600px){header{position:static}.search{width:100%}.game{min-height:92px}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-</style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FNF GitHub Mod Loader</title>
+    <style>
+        :root { --primary: #ff0077; --accent: #00d4ff; --bg: #0a0a0c; --card: #16161e; }
+        body { font-family: 'Segoe UI', sans-serif; background: var(--bg); color: white; margin: 0; padding: 20px; display: flex; flex-direction: column; align-items: center; }
+        
+        .container { width: 100%; max-width: 800px; }
+        .header { text-align: center; margin-bottom: 30px; }
+        h1 { color: var(--primary); text-transform: uppercase; letter-spacing: 2px; }
+
+        .mod-grid { 
+            display: grid; 
+            grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); 
+            gap: 15px; 
+            background: var(--card);
+            padding: 20px;
+            border-radius: 15px;
+            border: 1px solid #2d2d3a;
+        }
+
+        .mod-card {
+            background: #23232e;
+            padding: 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: 0.2s;
+            text-align: center;
+            font-size: 14px;
+            border: 1px solid transparent;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+
+        .mod-card:hover {
+            border-color: var(--accent);
+            background: #2d2d3d;
+            transform: translateY(-2px);
+            color: var(--accent);
+        }
+
+        #status {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background: var(--primary);
+            padding: 10px 20px;
+            border-radius: 30px;
+            font-weight: bold;
+            display: none;
+        }
+    </style>
 </head>
 <body>
-<header><div class="top"><div class="brand"><h1>Friday Night Funkin' Mods</h1><p>Choose a game from the collection.</p></div><input id="search" class="search" type="search" placeholder="Search mods…" autocomplete="off" aria-label="Search mods"></div></header>
-<main><div class="toolbar"><span id="count">Loading library…</span><button id="vslice" type="button">Play original FNF</button></div><section id="grid" class="grid" aria-live="polite"></section></main>
-<div class="note">Games run from this repository. Some games may take a little while to load. Use the close button to return to the library.</div>
-<section id="player" aria-label="Game player"><div class="playerbar"><button id="close" type="button">← Library</button><span id="playingTitle">Loading…</span><button id="newTab" type="button">Open in new tab ↗</button><button id="fullscreen" type="button">Fullscreen</button></div><iframe id="gameFrame" title="Friday Night Funkin' game" allow="autoplay; fullscreen; gamepad; pointer-lock" allowfullscreen></iframe></section>
+
+<div class="container">
+    <div class="header">
+        <h1>FNF Mod Engine</h1>
+        <p>Loading from <code>bubbls/fnf-mods</code></p>
+    </div>
+
+    <div class="mod-grid" id="modList">
+        </div>
+</div>
+
+<div id="status">Loading Mod...</div>
+
 <script>
-const MANIFEST_URL = "./manifest.json";
-const grid = document.getElementById("grid"), search = document.getElementById("search");
-const count = document.getElementById("count"), player = document.getElementById("player");
-const frame = document.getElementById("gameFrame"), title = document.getElementById("playingTitle");
-let games = [], selectedPath = "";
-function safePath(path){return path.split("/").map(encodeURIComponent).join("/");}
-function render(){
- const q=search.value.trim().toLowerCase();
- const shown=games.filter(g=>g.name.toLowerCase().includes(q)||g.path.toLowerCase().includes(q));
- count.textContent=shown.length+" of "+games.length+" games";
- grid.replaceChildren();
- if(!shown.length){const p=document.createElement("div");p.className="empty";p.textContent="No mods found. Try another search.";grid.append(p);return;}
- for(const game of shown){
-  const b=document.createElement("button");b.className="game";b.type="button";
-  const strong=document.createElement("strong");strong.textContent=game.name;
-  const small=document.createElement("small");small.textContent=game.path;
-  b.append(strong,small);b.addEventListener("click",()=>launch(game));grid.append(b);
- }
-}
-function launch(game){
- selectedPath=game.path;title.textContent=game.name;
- frame.src=safePath(game.path);player.classList.add("active");
- document.body.style.overflow="hidden";
-}
-function closePlayer(){player.classList.remove("active");frame.src="about:blank";document.body.style.overflow="";}
-document.getElementById("close").addEventListener("click",closePlayer);
-document.getElementById("newTab").addEventListener("click",()=>{if(selectedPath)window.open(safePath(selectedPath),"_blank","noopener");});
-document.getElementById("fullscreen").addEventListener("click",()=>{if(frame.requestFullscreen)frame.requestFullscreen();});
-document.getElementById("vslice").addEventListener("click",()=>launch({name:"Original Friday Night Funkin'",path:"vslice.html"}));
-search.addEventListener("input",render);
-document.addEventListener("keydown",e=>{if(e.key==="Escape"&&player.classList.contains("active"))closePlayer();});
-fetch(MANIFEST_URL).then(r=>{if(!r.ok)throw new Error("Could not load manifest.json");return r.json();}).then(data=>{
- games=Array.isArray(data.games)?data.games:[];
- games.sort((a,b)=>a.name.localeCompare(b.name));render();
-}).catch(err=>{count.textContent="Library failed to load";grid.innerHTML='<div class="empty">Could not load manifest.json. Check that the file exists beside index.html.</div>';console.error(err);});
+    // The list you provided
+    const mods = [
+        "2hot", "accelerant-hank", "agoti", "alternated", "animation", "annie", "asdf-muffin", "below-depths", 
+        "binary-breakdown", "blacks-betrayal", "bob-v2", "bside", "camellia-rude-buster", "candy-carrier", 
+        "carol-v2", "cg5", "chara", "city-tales", "confronting-yourself", "corrosion", "cory", "crunchin", 
+        "d-sides", "dave-and-bambi-v3", "deciever", "desolation", "doki-takeover-plus", "drop-and-roll", 
+        "due-debts", "dustin", "dusttale", "fleetway", "fnaf-3", "fnaf1", "fnaf2", "fnatpt", 
+        "gamebreaker-bundle", "glorkgloo", "golden-apple", "herobrine", "hex", "holiday", "hypno-v2", 
+        "imposter-bside", "infernal-bout", "iron-lung", "japan-creepypasta", "lost-animatic", 
+        "madness-0201A", "maginage-matches", "mario-port", "matt-v2", "matt-v3", "mcmadness", "miku", 
+        "mistful-crimson", "mm-dside", "mobmod", "neo", "new-week6", "ourple-guy-v2", "outnumbered", 
+        "piggyfield", "pluto", "pokepasta-perdition", "powerjack", "remnants", "rev-mixed", "rewrite", 
+        "rewritev22", "ryhthmic-revolution", "sarventes", "self-paced", "shaggy-4key", "shaggyxmatt", 
+        "shucks-demo", "shucks-v2", "sky", "smb-game-over", "sohv2", "sonic-exe-4", "spong", 
+        "starlight-mayhem", "sunday-hd", "sunday-rookie", "tabi", "tails-gets-trolledv2", "too-slow-fran", 
+        "tricky", "ugh", "undertale", "void", "walten-files", "wbwwb", "wednesday-infedility", "whitty", "x-event", "zardy"
+    ];
+
+    const listContainer = document.getElementById('modList');
+    const statusBox = document.getElementById('status');
+
+    async function init() {
+        if (!navigator.serviceWorker) {
+            alert("Your browser doesn't support Service Workers!");
+            return;
+        }
+
+        try {
+            await navigator.serviceWorker.register('sw.js');
+            console.log("Service Worker Active");
+        } catch (e) {
+            console.error("SW Registration failed", e);
+        }
+
+        mods.forEach(mod => {
+            const div = document.createElement('div');
+            div.className = 'mod-card';
+            div.textContent = mod;
+            div.onclick = () => launchMod(mod);
+            listContainer.appendChild(div);
+        });
+    }
+
+    async function launchMod(modName) {
+        statusBox.style.display = 'block';
+        statusBox.textContent = `Booting ${modName}...`;
+
+        // Tell the worker which mod we are focusing on
+        if (navigator.serviceWorker.controller) {
+            navigator.serviceWorker.controller.postMessage({
+                type: 'SET_MOD',
+                modName: modName
+            });
+        }
+
+        // Delay slightly for the SW to register the intent
+        setTimeout(() => {
+            statusBox.style.display = 'none';
+            // Open the index.html inside the virtual path
+            const virtualUrl = window.location.origin + '/_vfs/' + modName + '/index.html';
+            window.open(virtualUrl, '_blank');
+        }, 800);
+    }
+
+    init();
 </script>
 </body>
 </html>
